@@ -176,7 +176,7 @@ return (new PhpCsFixer\Config())->setRules([
         'trailing_comma_in_multiline' => false,
         'trim_array_spaces' => true,
         'unary_operator_spaces' => true,
-        'visibility_required' => true,
+        'modifier_keywords' => true,
         //void_return
         'whitespace_after_comma_in_array' => true,
         //yoda_style
